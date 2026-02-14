@@ -1,8 +1,9 @@
-# kiro-bot
+# discord-kiro-bot
 
 A Discord bot that answers questions using AI. Mention the bot and it replies via [Kiro CLI](https://kiro.dev).
 
-> **For personal use only**: Designed for individuals who want to make use of their Kiro credits. Do not deploy as a public bot or use in public channels. Use in your own server's private channels.
+> [!IMPORTANT]
+> For personal use only. Designed for individuals who want to make use of their Kiro credits. Do not deploy as a public bot or use in public channels. Use in your own server's private channels.
 
 ## Prerequisites
 
@@ -29,8 +30,8 @@ A Discord bot that answers questions using AI. Mention the bot and it replies vi
 ### 3. Install
 
 ```bash
-git clone <repo-url>
-cd kiro-bot
+git clone https://github.com/yu-kasuya/discord-kiro-bot.git
+cd discord-kiro-bot
 npm install
 npm run build
 ```
@@ -94,7 +95,7 @@ pm2 startup      # Run the command it outputs
 
 ## Security
 
-- The AI agent has no access to local files — it can only use web search
+- The AI agent has no access to local files
 - Replies never trigger `@everyone` or `@here` notifications
 - User input is passed safely without shell interpretation
 - Consecutive questions are rate-limited (30s cooldown per user)
@@ -102,7 +103,7 @@ pm2 startup      # Run the command it outputs
 ## Project Structure
 
 ```
-kiro-bot/
+discord-kiro-bot/
 ├── .kiro/agents/
 │   └── discord-bot.json   # AI agent config
 ├── src/
@@ -113,10 +114,10 @@ kiro-bot/
 └── .gitignore
 ```
 
+## Note
+
+This project was built with [Kiro](https://kiro.dev) + Claude Opus 4 (claude-sonnet-4-20250514).
+
 ## License
 
 MIT
-
----
-
-Built with [Kiro](https://kiro.dev).
